@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.15",
-    "tag":  "v1.0.15",
-    "date":  "2026-12-17",
-    "signed":  false,
-    "file":  "MediaOneAIMessenger_Setup_1.0.15.exe",
-    "size":  4497997,
-    "sha256":  "1ebb85add1d53efa72ce5b68810341eee59fe96218cea68d64e1958a22d838fe",
-    "url":  "https://github.com/MrOneAIHubx/MediaOneAIMessenger/releases/download/v1.0.15/MediaOneAIMessenger_Setup_1.0.15.exe",
-    "notes":  "## MediaOne AI Messenger v1.0.15\n\n- Cài đặt → \"Chỉ người được chọn\": danh sách Tên · ID Messenger để tick người được tự trả lời, có ô tìm kiếm và ô dán link hoặc ID. Hai người trùng tên vẫn phân biệt bằng ID.\n- Khách gửi ảnh: ChatGPT xem ảnh và trả lời (bật/tắt trong Cài đặt).\n- Khách nhờ tạo ảnh: ChatGPT tạo ảnh và app gửi ảnh vào Messenger, tối đa 3 ảnh/người/ngày (chỉnh được). Nhờ làm video thì từ chối khéo, gợi ý tạo ảnh.\n- Khách gửi video, ghi âm hoặc tệp: bot từ chối khéo theo tính cách đã chọn và mời nhắn chữ. Nhãn dán và GIF được bỏ qua.\n- Tự tìm đúng dự án ChatGPT (ví dụ MESS FACEBOOK) trong thanh bên mới của ChatGPT Business.\n- Gồm toàn bộ tính năng 1.0.13: khung phải ChatGPT / Claude / Ẩn AI chạy ngầm; tính cách Dễ thương (bị chửi vẫn giận dỗi đáng yêu), Hay giận dỗi, Hùng hổ, Lịch sự, Hài hước, Lạnh lùng; chỉ trả lời bạn bè hoặc người được chọn; chờ tự nhiên tối đa 20 giây, gõ từng đoạn, chia tin dài; chuyển cho bạn khi gặp từ khóa; mẫu trả lời nhanh; gửi ảnh QR khi khách hỏi số tài khoản; tự khởi động lại khi treo hoặc mất mạng.\n- Bộ cài Windows x64 chưa ký số."
+  "version": "1.0.16",
+  "tag": "v1.0.16",
+  "date": "2026-12-17",
+  "signed": false,
+  "file": "MediaOneAIMessenger_Setup_1.0.16.exe",
+  "size": 4505369,
+  "sha256": "ef32ec4816e74c6c23f2fd0b6352dcbc7d0a6089d8c879c8f2b92d80938d3a9e",
+  "url": "https://github.com/MrOneAIHubx/MediaOneAIMessenger/releases/download/v1.0.16/MediaOneAIMessenger_Setup_1.0.16.exe",
+  "notes": "(giống nội dung release ở trên)"
 }
